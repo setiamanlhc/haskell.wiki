@@ -7,6 +7,7 @@ Simon mentions four textbooks in the video interview. Below are links to the web
 
 Real World Haskell
 Real World Haskell is a typical O’Reilly programming language book. The content is available online for free, along with reader comments.
+http://book.realworldhaskell.org/read/
 
 Learn You a Haskell
 Learn You a Haskell is a very informal introduction, but it does a great job of explaining complex concepts. You can read it online for free. Some people don’t like the author’s sense of humour, but I thought it was mostly ok.
@@ -26,5 +27,6 @@ Online Help
 We hope you find this course to be well-supported, in terms of the learning materials and the interactive comments. We have a team of tutors to support the learning community.
 
 Other online sites also provide advice to Haskell beginners. For instance, the Haskell Cafe mailing list is a friendly place to post queries. There are also sub-reddits like haskellquestions.
+https://mail.haskell.org/mailman/listinfo/haskell-cafe
 
 In the comments section, please let us know which resources you find most useful.
