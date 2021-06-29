@@ -58,3 +58,14 @@ map :: (a -> b) -> [a] -> [b]
 map _ []     = []
 map f (x:xs) = f x : map f xs
 
+## . operator
+
+```haskell
+map (+5) (map (*3) [1..10])
+```
+
+same as
+```haskell
+map ((+5) . (*3)) [1..10]
+```
+
