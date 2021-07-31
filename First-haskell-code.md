@@ -21,3 +21,14 @@ Ok, one module loaded.
 ghci> quadruple 10
 40
 ```
+To get other command on ghci prompt you use :h, it will list out all available command in ghci.
+
+some usefull command:
+:load <name.hs>
+   load haskell file
+:reload
+   reload current script
+:? or :h 
+   get help
+:quit
+  quit ghci
