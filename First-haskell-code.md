@@ -24,11 +24,18 @@ ghci> quadruple 10
 To get other command on ghci prompt you use :h, it will list out all available command in ghci.
 
 some usefull command:
-:load <name.hs>
+* :load <name.hs>
+
    load haskell file
-:reload
+
+* :reload
+
    reload current script
-:? or :h 
+
+* :? or :h 
+
    get help
-:quit
+
+* :quit
+
   quit ghci
