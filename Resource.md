@@ -1,9 +1,15 @@
+
+**Online Editor**
+https://replit.com/languages/haskell
+
+
 Recommended Reading
 17 comments
 Jeremy visited Simon Thompson at the University of Kent to find out about Haskell textbooks. Simon has a huge collection of programming language books.
 
 Book Recommendations
 Simon mentions four textbooks in the video interview. Below are links to the websites for each book.
+
 
 Real World Haskell
 Real World Haskell is a typical O’Reilly programming language book. The content is available online for free, along with reader comments.
