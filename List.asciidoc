@@ -1,0 +1,18 @@
+## Empty List
+```
+emptylist = []
+```
+
+## Cons Operator
+```
+listWithOneElement = 1 : []
+listwithTwoElement = 1: 2: []
+```
+
+In ghci
+```
+[1,2,3] == 1: 2: 3: []
+True
+```
+
+
