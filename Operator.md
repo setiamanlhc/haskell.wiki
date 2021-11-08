@@ -1,3 +1,6 @@
+# Complete list of operator
+
+https://imada.sdu.dk/~rolf/Edu/DM22/F06/haskell-operatorer.pdf
 
 
 # let ... in ...
