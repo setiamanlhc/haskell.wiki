@@ -1,18 +1,4 @@
-:l <Filename>
-  Load haskell code
 
-:r
-  run Haskell code
-
-:! cls
-  run dos command clear screen
-
-!! n
-  get value of list based on position. 
-     "abc" !! 1 will return 'b'
-
-:t or :type <Function Name>
-   show type of function 
 
 # let ... in ...
 
