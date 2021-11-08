@@ -1,12 +1,9 @@
 # Common used GHCI Command
 
-:l <Filename>
+:load (:l) <Filename>
   Load haskell code
 
-:reload  (Reload last Haskell file)
-
-:r
-  run Haskell code
+:reload (:r) (Reload last Haskell file)
 
 :! cls
   run dos command clear screen
