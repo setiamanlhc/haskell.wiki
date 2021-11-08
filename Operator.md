@@ -10,6 +10,11 @@
             rootm = (-b - det)/a/2;
         in
             [rootm,rootp]
+
+# !! n Operator
+  get value of list based on position. 
+     "abc" !! 1 will return 'b'
+
 # Condition
 def max(x,y):
     if x > y:
