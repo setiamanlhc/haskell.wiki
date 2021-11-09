@@ -1,0 +1,13 @@
+
+https://www.haskell.org/ghcup/install/
+
+On Linux WSL
+
+```
+curl --proto '=https' --tlsv1.2 -sSf https://get-ghcup.haskell.org | sh
+```
+
+## Online Editor
+
+https://replit.com/new/haskell
+
