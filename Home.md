@@ -44,3 +44,17 @@ And tail [4,5,6] returns [5,6]
 result:
 “adgjmpsvy”
 
+
+## Monomorphic functions
+
+```haskell
+    f :: Int -> Char
+    f i = "abcdefghijklmnopqrstuvwxyz" !! i
+```
+
+```haskell
+    f :: Char->String
+    f x = x:" There is a kind of character in thy life"
+```
+## Polymorphism
+https://wiki.haskell.org/Polymorphism 
