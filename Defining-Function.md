@@ -28,3 +28,22 @@ f = f' where f' 1 = 0; f' x = x + f' (x-1)
 ```
 
 All of these can be written on a single line so you can use them in the web-based environment. So ho ahead and define your own length function, and try it out: length ['a','c' .. 'w']
+
+# Anonymous functions and operator sections
+Model a property as a function of type Txs -> Bool
+
+```
+hasBlockProp :: (Txs -> Bool) -> Chain -> Bool
+hasBlockProp  prop GenesisBlock = Fals
+hasBlockProp prop  (Block c t) = prop t || hasBlockProp prop c
+```
+
+prop can be implemented using lambda
+```
+hasBlockProp (\x -> x > 10) chain2
+```
+
+lambda can be written using operator section as follow
+```
+hasBlcokProp (>10) chain2
+```
