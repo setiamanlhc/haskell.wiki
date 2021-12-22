@@ -1,7 +1,7 @@
 # Important built in type classes
 
 Eq
-  emsp for types that support an equality test
+  &emsp; for types that support an equality test
 
 Ord
   for types that can be compared
