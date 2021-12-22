@@ -1,3 +1,16 @@
+# read
+Use readMaybe instead of read as the later will crash when invalid argument is given.
+
+import Text.Read
+
+readMaybe "True":: Maybe Bool
+Just True
+
+readMaybe "True1":: Maybe Bool
+Nothing
+
+
+# IO Handling
 
 putStrLn "hello world"
 
