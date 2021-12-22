@@ -1,29 +1,38 @@
 # Important built in type classes
 
 Eq
+
   &emsp; for types that support an equality test
 
 Ord
-  for types that can be compared
+
+  &emsp; for types that can be compared
 
 Num
-  for numeric types
+
+  &emsp; for numeric types
 
 Fractional
-  for fractional numeric types
+
+  &emsp; for fractional numeric types
 
 Show
-  for types that have a representation as string
+  
+&emsp; for types that have a representation as string
 
 
 Read
-  for types that can be parsed from strings
+  
+&emsp; for types that can be parsed from strings
 
 Enum
-  for types that can be enumerated
+  
+&emsp; for types that can be enumerated
 
 Bounded
-  Bounded
+  
+&emsp; Bounded
 
 Foldable
-  for container type
+  
+&emsp; for container type
