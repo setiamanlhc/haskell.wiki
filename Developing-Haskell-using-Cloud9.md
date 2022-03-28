@@ -20,3 +20,10 @@ once you sign in using new user, you can create cloud9 instance for development.
 
 Choose Ubuntu Server 18.04 LTS
 ![image](https://user-images.githubusercontent.com/1590866/160422086-6f358056-0f98-4d0d-ba46-ff6b6ebf0a98.png)
+
+# Install Haskell
+
+```
+curl --proto '=https' --tlsv1.2 -sSf https://get-ghcup.haskell.org | sh
+```
+
