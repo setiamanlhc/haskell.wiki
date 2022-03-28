@@ -21,6 +21,11 @@ once you sign in using new user, you can create cloud9 instance for development.
 Choose Ubuntu Server 18.04 LTS
 ![image](https://user-images.githubusercontent.com/1590866/160422086-6f358056-0f98-4d0d-ba46-ff6b6ebf0a98.png)
 
+# Increase EBS Volumn
+By default the storage size is 10GB. This is not enough to install GHC. You need to increase the volumne to 32 GB.
+Once you have increase the storage, you need to reboot the instance then the new storage will be reflected when you 
+view it useing "df -h" command.
+
 # Install Haskell
 
 ```
