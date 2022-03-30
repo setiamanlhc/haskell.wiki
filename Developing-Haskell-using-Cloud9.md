@@ -61,7 +61,7 @@ sudo adduser example sudo
 git --version
 git config --global user.name "Your Name"
 git config --global user.email "youremail@domain.com"
-``
+```
 
 You can see the list of current configuration by using bellow statement
 ```
@@ -74,5 +74,9 @@ git clone https://github.com/setiamanlhc/haskell.git
 If you want to preserve your token
 ```
 git config --global credential.helper cache
+```
+To clear saved token
+```
+git clone https://github.com/setiamanlhc/haskell.git
 ```
 
