@@ -32,3 +32,33 @@ view it useing "df -h" command.
 curl --proto '=https' --tlsv1.2 -sSf https://get-ghcup.haskell.org | sh
 ```
 
+Once Haskell installed successfully you shall see below message. You shall restart your instance when running ghci hit an error.
+```
+All done!
+
+To start a simple repl, run:
+  ghci
+
+To start a new haskell project in the current directory, run:
+  cabal init --interactive
+
+To install other GHC versions and tools, run:
+  ghcup tui
+
+If you are new to Haskell, check out https://www.haskell.org/ghcup/install/#first-steps
+haskell-user:~/environment $ 
+```
+
+Create a new user
+```
+sudo adduser example
+sudo adduser example sudo
+```
+
+# Setup Git
+
+```
+git --version
+git config --global user.name "Your Name"
+git config --global user.email "youremail@domain.com"
+``
