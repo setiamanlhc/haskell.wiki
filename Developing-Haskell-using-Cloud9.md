@@ -62,3 +62,8 @@ git --version
 git config --global user.name "Your Name"
 git config --global user.email "youremail@domain.com"
 ``
+
+You can see the list of current configuration by using bellow statement
+```
+git config --list
+```
