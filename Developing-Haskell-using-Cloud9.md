@@ -67,3 +67,12 @@ You can see the list of current configuration by using bellow statement
 ```
 git config --list
 ```
+To clone this repository you can run below statement. If it asked the password then enter token from your token generated in the Authentication.
+```
+git clone https://github.com/setiamanlhc/haskell.git
+```
+If you want to preserve your token
+```
+git config --global credential.helper cache
+```
+
