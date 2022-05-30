@@ -19,16 +19,34 @@ https://imada.sdu.dk/~rolf/Edu/DM22/F06/haskell-operatorer.pdf
      "abc" !! 1 will return 'b'
 
 # Condition
+
+Python example
+
+```python
 def max(x,y):
     if x > y:
         return x
     else:
         return y
+```
+**Examples**
 
-max x y = 
-        if x > y
-            then x
-            else y
+```haskell
+max x y = if x > y then x else y
+```
+condition in Guard. Using AND (&&), OR (||), and Greater Then Equal (>=).
+
+```haskell
+module StudentsFinalGrade (finalGrade) where
+
+finalGrade :: Int -> Int -> Int
+finalGrade exam project
+  | (exam > 90 ) || (project > 10) = 100
+  | (exam > 75) && (project >= 5) = 90
+  | (exam > 50) && (project >= 2) = 75
+  | otherwise = 0
+```
+
 # Monad
 * x <- action runs the IO action, gets its result, and binds it to x
 * let x = action defines x to be equivalent to action, but does not run anything. Later on, you can use y <- x meaning y <- action.
